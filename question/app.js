@@ -123,3 +123,47 @@ Q10
 // function foo() { let x = 1; }のxは、
 // foo関数内のスコープにしか存在せず、
 // 外部からは参照できないため、エラーが出力される。
+
+Q11
+const randomNumber = Math.floor(Math.random() * 10);
+console.log(randomNumber);
+
+Q12
+setTimeout(function() {
+  console.log("3秒経過しました！");
+}, 3000);
+
+Q13
+let num = 0;
+
+if (num > 0) {
+  console.log("num is greater than 0");
+} else if (num === 0) {
+  console.log("num is 0");
+} else {
+  console.log("num is less than 0");
+}
+
+Q14
+let numbers = [];
+for (let i = 0; i < 100; i++) {
+  numbers.push(i);
+}
+console.log(numbers);
+
+Q15
+let mixed = [4, '2', 5, '8', '9', 0, 1];
+
+let result = mixed.map(element => {
+  if (typeof element === 'number') {
+    if (element % 2 === 0) {
+      return 'even';
+    } else {
+      return 'odd';
+    }
+  } else {
+    return 'not number';
+  }
+});
+
+console.log(result);
